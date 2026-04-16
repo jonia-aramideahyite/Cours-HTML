@@ -1,0 +1,53 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+}
+
+
+.bloc {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+
+.bloc img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.bloc h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 18px;
+.bloc p {
+    font-size: 14px;
+    color: #555;
+}
+
+
+@media (max-width: 992px) {
+    .galerie {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+    .galerie {
+        grid-template-columns: 1fr;
+    }
+}
